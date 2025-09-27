@@ -1,0 +1,123 @@
+/* Dashboard Page Specific Styles */
+
+/* Hero Section */
+.dashboard-hero {
+  @apply bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900;
+}
+
+.dashboard-hero-icon {
+  @apply text-blue-400;
+}
+
+/* Portfolio Overview */
+.portfolio-grid {
+  @apply grid grid-cols-1 sm:grid-cols-3 gap-6;
+}
+
+.portfolio-card {
+  @apply rounded-xl p-6 text-center;
+}
+
+.portfolio-card-balance {
+  @apply bg-green-600/20 border border-green-500/30;
+}
+
+.portfolio-card-network {
+  @apply bg-blue-600/20 border border-blue-500/30;
+}
+
+.portfolio-card-value {
+  @apply bg-purple-600/20 border border-purple-500/30;
+}
+
+.portfolio-icon {
+  @apply text-4xl mb-4;
+}
+
+.portfolio-title {
+  @apply text-gray-400 text-sm mb-2;
+}
+
+.portfolio-value {
+  @apply text-white text-3xl font-bold;
+}
+
+/* Quick Actions */
+.quick-actions-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-6;
+}
+
+.quick-action-card {
+  @apply bg-gray-800 border border-gray-700 rounded-xl p-6 transition-all duration-300 hover:shadow-lg hover:scale-105 cursor-pointer;
+}
+
+.quick-action-card-deposit {
+  @apply hover:border-green-500;
+}
+
+.quick-action-card-withdraw {
+  @apply hover:border-red-500;
+}
+
+/* Account Information */
+.account-info-grid {
+  @apply grid grid-cols-1 gap-6;
+}
+
+.account-info-card {
+  @apply bg-gray-800 border border-gray-600 rounded-xl p-6;
+}
+
+.account-address {
+  @apply text-gray-300 mb-4;
+}
+
+.copy-button {
+  @apply w-full p-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors;
+}
+
+/* Recent Activity */
+.activity-container {
+  @apply w-full max-w-4xl;
+}
+
+.activity-card {
+  @apply bg-gray-800/50 border border-gray-600/50 rounded-xl p-6 text-center;
+}
+
+.activity-icon {
+  @apply text-gray-400 mb-4;
+}
+
+.activity-text {
+  @apply text-gray-400;
+}
+
+/* Bottom Section */
+.dashboard-bottom {
+  @apply bg-gradient-to-t from-gray-900 via-blue-900 to-purple-900;
+}
+
+/* Wallet Not Connected */
+.wallet-not-connected {
+  @apply bg-red-500/20;
+}
+
+.connect-wallet-card {
+  @apply bg-red-600/20 border border-red-500/30 rounded-xl p-6 text-center;
+}
+
+.connect-wallet-icon {
+  @apply text-red-400;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  .portfolio-grid {
+    @apply grid-cols-1;
+  }
+  
+  .quick-actions-grid {
+    @apply grid-cols-1;
+  }
+}

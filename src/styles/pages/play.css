@@ -1,0 +1,91 @@
+/* Play Page Specific Styles */
+
+/* Game Cards */
+.game-card {
+  @apply bg-gray-800 border border-gray-700 rounded-xl p-6 transition-all duration-300 hover:shadow-lg hover:scale-105 cursor-pointer;
+}
+
+.game-card-active {
+  @apply border-green-500 bg-gray-800;
+}
+
+.game-card-disabled {
+  @apply border-gray-600 bg-gray-700 opacity-60 cursor-not-allowed;
+}
+
+.game-card-coming-soon {
+  @apply border-yellow-500 bg-gray-700;
+}
+
+/* Game Status Indicators */
+.game-status-active {
+  @apply flex items-center justify-center text-green-400 text-sm;
+}
+
+.game-status-coming-soon {
+  @apply flex items-center justify-center text-yellow-400 text-sm;
+}
+
+.game-status-disabled {
+  @apply flex items-center justify-center text-gray-400 text-sm;
+}
+
+/* Game Features Section */
+.game-features-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-6;
+}
+
+.game-feature-card {
+  @apply bg-gray-800/50 border border-gray-600/50 rounded-xl p-6 text-center;
+}
+
+.game-feature-card-fair {
+  @apply bg-green-600/20 border-green-500/30;
+}
+
+.game-feature-card-instant {
+  @apply bg-blue-600/20 border-blue-500/30;
+}
+
+.game-feature-card-secure {
+  @apply bg-purple-600/20 border-purple-500/30;
+}
+
+/* Hero Section for Play Page */
+.play-hero {
+  @apply bg-gradient-to-br from-gray-900 via-green-900 to-blue-900;
+}
+
+.play-hero-icon {
+  @apply text-green-400;
+}
+
+/* Content Sections */
+.play-content-primary {
+  @apply bg-gray-900;
+}
+
+.play-content-secondary {
+  @apply bg-gray-800;
+}
+
+/* Bottom Section */
+.play-bottom {
+  @apply bg-gradient-to-t from-gray-900 via-green-900 to-blue-900;
+}
+
+/* Game Selection Grid */
+.game-selection-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-6;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  .game-selection-grid {
+    @apply grid-cols-1;
+  }
+  
+  .game-features-grid {
+    @apply grid-cols-1;
+  }
+}

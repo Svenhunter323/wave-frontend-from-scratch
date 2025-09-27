@@ -1,0 +1,171 @@
+/* Common Styles for Reusable Components */
+
+/* Card Component Styles */
+.card-base {
+  @apply bg-gray-800 border border-gray-700 rounded-xl p-6 transition-all duration-300;
+}
+
+.card-hover {
+  @apply hover:shadow-lg hover:scale-105;
+}
+
+.card-clickable {
+  @apply cursor-pointer;
+}
+
+/* Grid Component Styles */
+.grid-responsive-1 {
+  @apply grid grid-cols-1;
+}
+
+.grid-responsive-2 {
+  @apply grid grid-cols-1 sm:grid-cols-2;
+}
+
+.grid-responsive-3 {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3;
+}
+
+.grid-responsive-4 {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4;
+}
+
+.grid-responsive-5 {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5;
+}
+
+.grid-responsive-6 {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6;
+}
+
+/* Hero Section Styles */
+.hero-base {
+  @apply relative min-h-screen overflow-hidden;
+}
+
+.hero-overlay {
+  @apply absolute inset-0 bg-black/30;
+}
+
+.hero-content {
+  @apply relative z-10 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center min-h-screen;
+}
+
+.hero-logo {
+  @apply w-24 h-24 mx-auto mb-8 transition-all duration-1000;
+}
+
+.hero-title {
+  @apply text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 text-center transition-all duration-1000 delay-300;
+}
+
+.hero-description {
+  @apply text-lg sm:text-xl lg:text-2xl text-gray-300 text-center max-w-3xl mx-auto px-4 transition-all duration-1000 delay-500;
+}
+
+.hero-scroll-indicator {
+  @apply absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce;
+}
+
+/* Content Section Styles */
+.content-section-base {
+  @apply py-16;
+}
+
+.content-section-container {
+  @apply px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto;
+}
+
+.content-section-title {
+  @apply text-center mb-12;
+}
+
+.content-section-heading {
+  @apply text-3xl sm:text-4xl font-bold text-white mb-4;
+}
+
+.content-section-description {
+  @apply text-lg text-gray-300 max-w-2xl mx-auto;
+}
+
+/* Bottom Section Styles */
+.bottom-section-base {
+  @apply relative min-h-[50vh] overflow-hidden;
+}
+
+.bottom-section-overlay {
+  @apply absolute inset-0 bg-black/40;
+}
+
+.bottom-section-content {
+  @apply relative z-10 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center min-h-[50vh];
+}
+
+.bottom-section-title {
+  @apply text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 text-center;
+}
+
+.bottom-section-description {
+  @apply text-lg sm:text-xl text-gray-300 text-center max-w-2xl mx-auto px-4 mb-8;
+}
+
+/* Animation Classes */
+.animate-fade-in {
+  @apply opacity-0 translate-y-10;
+}
+
+.animate-fade-in-visible {
+  @apply opacity-100 translate-y-0;
+}
+
+.animate-slide-up {
+  @apply transform translate-y-10 opacity-0;
+}
+
+.animate-slide-up-visible {
+  @apply transform translate-y-0 opacity-100;
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-gray-700 hover:bg-gray-600 text-white font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+.btn-success {
+  @apply bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+/* Icon Colors */
+.icon-blue {
+  @apply text-blue-400;
+}
+
+.icon-green {
+  @apply text-green-400;
+}
+
+.icon-red {
+  @apply text-red-400;
+}
+
+.icon-yellow {
+  @apply text-yellow-400;
+}
+
+.icon-purple {
+  @apply text-purple-400;
+}
+
+.icon-gray {
+  @apply text-gray-400;
+}
+
+/* Background Gradients - These are now defined in individual page CSS files */

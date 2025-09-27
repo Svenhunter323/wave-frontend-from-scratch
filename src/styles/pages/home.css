@@ -1,0 +1,57 @@
+/* Home Page Specific Styles */
+
+/* Hero Section */
+.home-hero {
+  @apply bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900;
+}
+
+.home-hero-icon {
+  @apply text-blue-400;
+}
+
+/* Quick Actions Section */
+.quick-actions-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-6;
+}
+
+.quick-action-card {
+  @apply bg-gray-800 border border-gray-700 rounded-xl p-6 transition-all duration-300 hover:shadow-lg hover:scale-105 cursor-pointer;
+}
+
+/* Features Section */
+.features-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+.feature-card {
+  @apply bg-gray-800 border border-gray-700 rounded-xl p-6 transition-all duration-300 hover:shadow-lg hover:scale-105;
+}
+
+/* Wallet Info Section */
+.wallet-info-section {
+  @apply bg-gray-900;
+}
+
+.wallet-info-container {
+  @apply space-y-6;
+}
+
+/* Bottom Section */
+.home-bottom {
+  @apply bg-gradient-to-t from-gray-900 via-blue-900 to-purple-900;
+}
+
+.help-card {
+  @apply bg-blue-600/20 border-blue-500/30 rounded-xl p-6 text-center;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  .quick-actions-grid {
+    @apply grid-cols-1;
+  }
+  
+  .features-grid {
+    @apply grid-cols-1;
+  }
+}
