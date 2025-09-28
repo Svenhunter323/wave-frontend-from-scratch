@@ -53,13 +53,13 @@ export const getMode = () => import.meta.env.MODE
  */
 export const logEnvInfo = () => {
   if (isDev()) {
-    console.group('🔧 Environment Configuration')
+    console.group('Environment Configuration')
     console.log('Mode:', getMode())
     console.log('App Name:', import.meta.env.VITE_APP_NAME || 'Wave Frontend')
     console.log('App Version:', import.meta.env.VITE_APP_VERSION || '1.0.0')
-    console.log('WalletConnect Project ID:', import.meta.env.VITE_WALLETCONNECT_PROJECT_ID ? '✅ Set' : '⚠️ Using Fallback')
-    console.log('Analytics:', '❌ Disabled (prevents API errors)')
-    console.log('Debug Mode:', getEnvVar('VITE_ENABLE_DEBUG_MODE', false, 'boolean') ? '✅ Enabled' : '❌ Disabled')
+    console.log('WalletConnect Project ID:', import.meta.env.VITE_WALLETCONNECT_PROJECT_ID ? 'Set' : 'Using Fallback')
+    console.log('Analytics:', 'Disabled (prevents API errors)')
+    console.log('Debug Mode:', getEnvVar('VITE_ENABLE_DEBUG_MODE', false, 'boolean') ? 'Enabled' : 'Disabled')
     console.groupEnd()
   }
 }
@@ -73,7 +73,7 @@ export const validateEnvVars = (requiredVars = []) => {
   const missing = requiredVars.filter(varName => !import.meta.env[varName])
   
   if (missing.length > 0) {
-    console.error('❌ Missing required environment variables:', missing)
+    console.error('Missing required environment variables:', missing)
     return false
   }
   

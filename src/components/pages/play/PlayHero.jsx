@@ -16,7 +16,7 @@ const PlayHero = () => {
 
         {/* Title */}
         <h1 className="hero-title">
-          🎮 Play Games
+          Play Games
         </h1>
 
         {/* Description */}

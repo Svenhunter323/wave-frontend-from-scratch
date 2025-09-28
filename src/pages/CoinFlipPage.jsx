@@ -60,10 +60,10 @@ const CoinFlipPage = () => {
     setHistory(prev => [newHistoryEntry, ...prev].slice(0, 10))
 
     if (choice === randomResult) {
-      showSuccess('You won! 🎉')
+      showSuccess('You won!')
       setStats(prev => ({ ...prev, wins: prev.wins + 1, total: prev.total + 1 }))
     } else {
-      showError('You lost! 😢')
+      showError('You lost!')
       setStats(prev => ({ ...prev, losses: prev.losses + 1, total: prev.total + 1 }))
     }
   }

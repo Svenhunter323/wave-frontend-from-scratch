@@ -71,7 +71,7 @@ const ModernFeaturesShowcase = () => {
     <section className={`${RESPONSIVE_CLASSES.container} ${RESPONSIVE_CLASSES.sectionPadding} bg-gray-800/30`}>
       <div className="text-center mb-8 sm:mb-12">
         <h2 className={`${RESPONSIVE_CLASSES.headingText} sm:text-3xl text-white mb-4`}>
-          🚀 Modern Web3 Features
+          Modern Web3 Features
         </h2>
         <p className={`${RESPONSIVE_CLASSES.bodyText} text-gray-400 max-w-3xl mx-auto`}>
           Your Wave Frontend now includes the latest and most modern Web3 technologies and patterns

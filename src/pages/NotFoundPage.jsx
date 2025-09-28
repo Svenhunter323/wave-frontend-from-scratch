@@ -18,7 +18,7 @@ const NotFoundPage = () => {
             to="/"
             className="inline-block px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
           >
-            🏠 Go Home
+            Go Home
           </Link>
           
           <div className="text-gray-400 text-sm">
@@ -27,13 +27,13 @@ const NotFoundPage = () => {
           
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/play" className="text-blue-400 hover:text-blue-300 transition-colors">
-              🎮 Play
+              Play
             </Link>
             <Link to="/coinflip" className="text-blue-400 hover:text-blue-300 transition-colors">
               🪙 Coin Flip
             </Link>
             <Link to="/dashboard" className="text-blue-400 hover:text-blue-300 transition-colors">
-              📊 Dashboard
+              Dashboard
             </Link>
             <Link to="/howto" className="text-blue-400 hover:text-blue-300 transition-colors">
               ❓ How To

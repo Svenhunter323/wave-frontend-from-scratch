@@ -2,11 +2,75 @@
 
 /* Hero Section */
 .home-hero {
-  @apply bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900;
+  @apply relative;
 }
 
-.home-hero-icon {
-  @apply text-blue-400;
+.hero-content-layout {
+  @apply flex items-center justify-between w-full h-full;
+}
+
+.hero-text-content {
+  @apply flex-1 pr-8;
+  max-width: 50%;
+}
+
+.hero-image-section {
+  @apply flex-1;
+  max-width: 50%;
+}
+
+/* Mobile Layout - Stack vertically */
+@media (max-width: 768px) {
+  .hero-content-layout {
+    @apply flex-col items-center justify-center space-y-8;
+    padding-top: 4rem;
+  }
+
+  .hero-text-content {
+    @apply w-full pr-0 text-center;
+    max-width: 100%;
+  }
+
+  .hero-image-section {
+    @apply w-full;
+    max-width: 100%;
+  }
+}
+
+.hero-wave-background {
+  @apply absolute inset-0 w-full h-full;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+}
+
+.hero-image-container {
+  @apply absolute transition-all duration-1000;
+  left: 60%;
+  top: 45%;
+  /* transform: translate(-50%, -50%); */
+  z-index: 20;
+}
+
+/* Mobile - Reset positioning for vertical layout */
+@media (max-width: 768px) {
+  .hero-image-container {
+    @apply relative left-auto top-auto;
+    transform: none;
+  }
+}
+
+.hero-image {
+  @apply w-80 h-80 sm:w-96 sm:h-96 lg:w-[28rem] lg:h-[28rem] object-contain;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
 }
 
 /* Quick Actions Section */

@@ -40,35 +40,35 @@ export const THEME_CONFIG = {
 export const NAVIGATION_ITEMS = [
   {
     id: 'home',
-    label: 'Home',
+    label: 'HOME',
     path: '/',
     icon: '',
     description: 'Welcome to Wave Frontend'
   },
   {
     id: 'play',
-    label: 'Play',
+    label: 'PLAY',
     path: '/play',
     icon: '',
     description: 'Interactive Games'
   },
   {
     id: 'coinflip',
-    label: 'Coin Flip',
+    label: 'COINFLIP',
     path: '/coinflip',
     icon: '',
     description: 'Coin Flipping Game'
   },
   {
     id: 'dashboard',
-    label: 'Dashboard',
+    label: 'DASHBOARD',
     path: '/dashboard',
     icon: '',
     description: 'User Dashboard'
   },
   {
     id: 'howto',
-    label: 'How To',
+    label: 'HOWTO',
     path: '/howto',
     icon: '',
     description: 'How to Use'

@@ -2,7 +2,7 @@
 
 A modern Web3 application built with React, Vite, Tailwind CSS, and WalletConnect v2. This project provides a well-structured foundation for building decentralized applications with support for BNB Smart Chain.
 
-## 🚀 Features
+## Features
 
 - **Modern Tech Stack**: React 19, Vite, Tailwind CSS
 - **Web3 Integration**: WalletConnect v2, Wagmi, Viem
@@ -54,7 +54,7 @@ src/
    npm run dev
    ```
 
-## 🔧 Available Scripts
+## Available Scripts
 
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
@@ -73,7 +73,7 @@ src/
 | `VITE_ENABLE_MAINNET` | Enable mainnet support | true |
 | `VITE_ENABLE_ANALYTICS` | Enable analytics | true |
 
-## 🎨 UI Components
+## UI Components
 
 ### Layout Components
 - **Layout**: Main layout wrapper with fixed header
@@ -91,7 +91,7 @@ src/
 - **Logo**: Application logo component
 - **Navigation**: Navigation menu component
 
-## 🔗 Custom Hooks
+## Custom Hooks
 
 ### useWallet
 Manages wallet connection state and provides utility functions:
@@ -131,7 +131,7 @@ This application integrates with:
 - BNB Smart Chain Testnet (Default)
 - BNB Smart Chain Mainnet
 
-## 🎯 Key Features
+## Key Features
 
 ### Fixed Header Navigation
 - Header remains fixed during scrolling
@@ -150,7 +150,7 @@ This application integrates with:
 - Network status indicators
 - Support for multiple chains
 
-## 🚀 Deployment
+## Deployment
 
 1. **Build the application**
    ```bash
